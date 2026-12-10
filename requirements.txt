@@ -1,0 +1,16 @@
+dalex==1.7.2
+imbalanced-learn==0.14.2
+ipykernel==7.4.0
+jupyter==1.1.1
+lightgbm==4.7.0
+matplotlib==3.11.2
+nbconvert==7.17.2
+numpy==2.5.5
+optuna==5.1.0
+pandas==3.1.1
+python-pptx==1.0.2
+scikit-learn==1.9.1
+seaborn==0.13.2
+setuptools==80.10.2
+shap==0.54.1
+xgboost==3.4.1

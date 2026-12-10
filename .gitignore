@@ -1,0 +1,57 @@
+# Allow-list: everything is ignored unless it is named below.
+# The repository holds the deliverables and what is needed to reproduce them; working material stays local.
+/*
+
+!/.gitignore
+!/README.md
+!/README_es.md
+!/LICENSE
+!/NOTICE.md
+!/requirements.txt
+!/prediccion_cancelaciones_hoteleras.ipynb
+
+# Data: the public dataset, as provided by the course
+!/data/
+/data/*
+!/data/reservas_hoteleras.csv
+
+# Slides: deck (.pptx and .pdf) and the deck's charts
+!/slides/
+/slides/*
+!/slides/prediccion_cancelaciones_hoteleras.pptx
+!/slides/prediccion_cancelaciones_hoteleras.pdf
+!/slides/img/
+/slides/img/*
+!/slides/img/*.png
+
+# Scripts
+!/scripts/
+/scripts/*
+!/scripts/brand.py
+!/scripts/build_deck.py
+!/scripts/check_brand.py
+!/scripts/check_deck.py
+!/scripts/export_figures.py
+!/scripts/number_lookup.py
+
+# Brand: the logo only
+!/assets/
+/assets/*
+!/assets/brand/
+/assets/brand/*
+!/assets/brand/dnr-logo.png
+!/assets/brand/dnr-logo-complex.png
+
+# Docs: assignment brief and README images
+!/docs/
+/docs/*
+!/docs/enunciado_caso_practico.pdf
+!/docs/img/
+/docs/img/*
+!/docs/img/*.png
+
+# Never versioned, wherever they are
+.DS_Store
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
